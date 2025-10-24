@@ -1,0 +1,98 @@
+body {
+  background: linear-gradient(135deg, #d7ccc8, #90caf9);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+
+/* Carte principale */
+.employee-card {
+  background: #fff;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(80, 60, 40, 0.25);
+  max-width: 850px;
+  width: 100%;
+}
+
+/* Titre */
+.title {
+  background: linear-gradient(90deg, #3f51b5, #795548);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+/* Inputs */
+.input-style {
+  border: 2px solid #90a4ae;
+  border-radius: 10px;
+}
+
+.input-style:focus {
+  border-color: #3f51b5;
+  box-shadow: 0 0 6px rgba(63, 81, 181, 0.4);
+}
+
+/* Bouton bleu/marron */
+.btn-blue {
+  background: linear-gradient(90deg, #3f51b5, #795548);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #32408f, #5d4037);
+}
+
+/* Tableau */
+.employee-table thead {
+  background: linear-gradient(90deg, #90caf9, #d7ccc8);
+}
+
+.employee-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Boutons actions */
+.btn-outline-brown {
+  border-color: #795548;
+  color: #795548;
+}
+
+.btn-outline-brown:hover {
+  background-color: #795548;
+  color: white;
+}
+
+.btn-outline-danger {
+  border-color: #d32f2f;
+  color: #d32f2f;
+}
+
+.btn-outline-danger:hover {
+  background-color: #d32f2f;
+  color: white;
+}
+
+/* Clear */
+.clear-btn {
+  background: linear-gradient(90deg, #795548, #3f51b5);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(63, 81, 181, 0.4);
+}
